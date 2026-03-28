@@ -1,0 +1,224 @@
+{
+  "airlines": {
+    "BA": {
+      "name": "British Airways",
+      "iata": "BA",
+      "checkin": {
+        "online_opens_hours_before": 24,
+        "online_closes_hours_before": 1,
+        "desk_closes_minutes_before": 45
+      },
+      "baggage": {
+        "economy": {
+          "cabin": "1 bag up to 23kg",
+          "checked": "1 bag up to 23kg",
+          "extra_bag_fee_gbp": 65
+        },
+        "business": {
+          "cabin": "1 bag up to 23kg",
+          "checked": "2 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        },
+        "first": {
+          "cabin": "1 bag up to 23kg",
+          "checked": "3 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        }
+      },
+      "change_policy": {
+        "flex_ticket": "Free changes anytime",
+        "standard_ticket": "Fee of £60 per person",
+        "sale_ticket": "Non-changeable, non-refundable"
+      },
+      "cancellation": {
+        "refundable": "Full refund to original payment within 7 days",
+        "non_refundable": "Travel voucher only, valid 12 months"
+      },
+      "seat_upgrade": {
+        "method": "Bid via the BA app or website up to 24h before",
+        "cost_range": "From £50 one-way depending on route"
+      },
+      "contact": "0344 493 0787"
+    },
+    "EK": {
+      "name": "Emirates",
+      "iata": "EK",
+      "checkin": {
+        "online_opens_hours_before": 48,
+        "online_closes_hours_before": 3,
+        "desk_closes_minutes_before": 60
+      },
+      "baggage": {
+        "economy": {
+          "cabin": "1 bag up to 7kg",
+          "checked": "1 bag up to 25kg",
+          "extra_bag_fee_gbp": 75
+        },
+        "business": {
+          "cabin": "2 bags up to 7kg each",
+          "checked": "2 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        },
+        "first": {
+          "cabin": "2 bags up to 7kg each",
+          "checked": "3 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        }
+      },
+      "change_policy": {
+        "flex_ticket": "Free changes, fare difference may apply",
+        "standard_ticket": "Fee of £45 per person plus fare difference",
+        "sale_ticket": "Non-changeable"
+      },
+      "cancellation": {
+        "refundable": "Full refund minus £30 admin fee",
+        "non_refundable": "No refund, taxes refundable only"
+      },
+      "seat_upgrade": {
+        "method": "Upgrade Bidding via Emirates website or app",
+        "cost_range": "From £200 one-way for long-haul"
+      },
+      "contact": "0344 800 2777"
+    },
+    "AI": {
+      "name": "Air India",
+      "iata": "AI",
+      "checkin": {
+        "online_opens_hours_before": 48,
+        "online_closes_hours_before": 2,
+        "desk_closes_minutes_before": 60
+      },
+      "baggage": {
+        "economy": {
+          "cabin": "1 bag up to 8kg",
+          "checked": "1 bag up to 23kg",
+          "extra_bag_fee_gbp": 50
+        },
+        "business": {
+          "cabin": "2 bags up to 8kg each",
+          "checked": "2 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        },
+        "first": {
+          "cabin": "2 bags up to 8kg each",
+          "checked": "3 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        }
+      },
+      "change_policy": {
+        "flex_ticket": "Free changes, fare difference applies",
+        "standard_ticket": "Fee of £35 per person plus fare difference",
+        "sale_ticket": "Non-changeable, non-refundable"
+      },
+      "cancellation": {
+        "refundable": "Full refund within 24h of booking, otherwise £40 fee",
+        "non_refundable": "No refund"
+      },
+      "seat_upgrade": {
+        "method": "Request via Air India website or call centre",
+        "cost_range": "From £150 one-way to India routes"
+      },
+      "contact": "0208 560 9996"
+    },
+    "VS": {
+      "name": "Virgin Atlantic",
+      "iata": "VS",
+      "checkin": {
+        "online_opens_hours_before": 24,
+        "online_closes_hours_before": 3,
+        "desk_closes_minutes_before": 60
+      },
+      "baggage": {
+        "economy": {
+          "cabin": "1 bag up to 10kg",
+          "checked": "1 bag up to 23kg",
+          "extra_bag_fee_gbp": 60
+        },
+        "premium": {
+          "cabin": "1 bag up to 10kg",
+          "checked": "2 bags up to 23kg each",
+          "extra_bag_fee_gbp": 0
+        },
+        "upper_class": {
+          "cabin": "2 bags up to 10kg each",
+          "checked": "3 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        }
+      },
+      "change_policy": {
+        "flex_ticket": "Free changes",
+        "standard_ticket": "Fee of £50 per person",
+        "sale_ticket": "Non-changeable"
+      },
+      "cancellation": {
+        "refundable": "Full refund to original payment",
+        "non_refundable": "Flight credit only, valid 24 months"
+      },
+      "seat_upgrade": {
+        "method": "Bid via Virgin Atlantic website up to 24h before",
+        "cost_range": "From £100 one-way"
+      },
+      "contact": "0344 874 7747"
+    },
+    "QF": {
+      "name": "Qantas",
+      "iata": "QF",
+      "checkin": {
+        "online_opens_hours_before": 24,
+        "online_closes_hours_before": 1,
+        "desk_closes_minutes_before": 60
+      },
+      "baggage": {
+        "economy": {
+          "cabin": "1 bag up to 7kg",
+          "checked": "1 bag up to 30kg",
+          "extra_bag_fee_gbp": 80
+        },
+        "business": {
+          "cabin": "2 bags up to 7kg each",
+          "checked": "2 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        },
+        "first": {
+          "cabin": "2 bags up to 7kg each",
+          "checked": "3 bags up to 32kg each",
+          "extra_bag_fee_gbp": 0
+        }
+      },
+      "change_policy": {
+        "flex_ticket": "Free changes",
+        "standard_ticket": "Fee of AUD 75 plus fare difference",
+        "sale_ticket": "Non-changeable"
+      },
+      "cancellation": {
+        "refundable": "Full refund minus AUD 50 admin fee",
+        "non_refundable": "Travel credit only"
+      },
+      "seat_upgrade": {
+        "method": "Points upgrade or bid via Qantas app",
+        "cost_range": "From £180 one-way on long-haul"
+      },
+      "contact": "0845 774 7767"
+    }
+  },
+  "general_policies": {
+    "arrive_before_flight": {
+      "international": "3 hours before departure",
+      "domestic_uk": "90 minutes before departure",
+      "note": "Add extra time during peak hours or if checking bags"
+    },
+    "security_tips": {
+      "liquids": "100ml per container, all in a single clear 1-litre bag",
+      "electronics": "Laptops and tablets out of bags separately",
+      "shoes": "May be asked to remove at security"
+    },
+    "cancelled_flight_rights": {
+      "eu261_applies": "If flight departs from UK/EU or arrives into UK/EU on UK/EU carrier",
+      "compensation_short": "Flights under 1500km delayed 3h+ — £220 per person",
+      "compensation_medium": "1500–3500km delayed 3h+ — £350 per person",
+      "compensation_long": "Over 3500km delayed 4h+ — £520 per person",
+      "right_to_reroute": "Always entitled to rerouting or full refund",
+      "right_to_care": "Meals, refreshments, hotel if overnight delay"
+    }
+  }
+}

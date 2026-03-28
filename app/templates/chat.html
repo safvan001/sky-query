@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sky Query</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/chat.css') }}" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1 class="title">Sky Query</h1>
+      </header>
+
+      <main class="chat" id="chat" aria-live="polite"></main>
+
+      <footer class="composer">
+        <div class="composer-row">
+          <button type="button" class="btn-mic" id="btn-mic" aria-pressed="false" title="Record voice query">
+            <span class="btn-mic-icon" aria-hidden="true"></span>
+            <span class="btn-mic-label" id="mic-label">Mic</span>
+          </button>
+          <input
+            type="text"
+            id="input-text"
+            class="input-text"
+            placeholder="e.g. What terminal is flight BA256?"
+            autocomplete="off"
+            aria-label="Message"
+          />
+          <button type="button" class="btn-send" id="btn-send">Send</button>
+        </div>
+        <p class="hint">Voice is sent as WAV for speech recognition. Allow microphone when prompted.</p>
+      </footer>
+    </div>
+
+    <audio id="tts-player" hidden></audio>
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+  </body>
+</html>
